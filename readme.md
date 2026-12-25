@@ -123,8 +123,19 @@ See `docs/troubleshooting.md` for common issues (missing binaries, DRM, rate lim
 
 ## License
 
-This project is provided as-is for personal use. Downloading YouTube content may be subject to YouTube's Terms of Service and applicable copyright law — use responsibly.
+This project is licensed under the **GNU Affero General Public License v3.0** (AGPL-3.0). See the full license text in [`LICENSE`](LICENSE).
+
+### AGPL-3.0 key points
+
+- You are free to use, study, share, and modify the software.
+- If you distribute modified versions, you must make the complete source code available under the same AGPL-3.0 license.
+- If you run a modified version on a network server and users interact with it remotely, you must offer those users a way to receive the Corresponding Source (see section 13 of the license).
+- There is no warranty for the program, to the extent permitted by applicable law.
 
 ---
 
-Advanced docs: [`docs/`](docs/) · Agent guidance: [`CLAUDE.md`](CLAUDE.md)
+**Legal notice:** Downloading YouTube content may be subject to YouTube's Terms of Service and applicable copyright law — use responsibly. The AGPL-3.0 governs the software itself, not the content you download.
+
+---
+
+Advanced docs: [`docs/`](docs/) · Agent guidance: [`CLAUDE.md`](CLAUDE.md) · License: [`LICENSE`](LICENSE)
