@@ -65,7 +65,7 @@ enum YTDLPParser {
         }
 
         var size = ""
-        if let sizeRegex = try? NSRegularExpression(pattern: "\\sof\\s+([^\\s]+)"),
+        if let sizeRegex = try? NSRegularExpression(pattern: "\\sof\\s+~?\\s*([0-9][^\\s]*)"),
            let sizeMatch = sizeRegex.firstMatch(in: line, range: fullRange),
            sizeMatch.range.location != NSNotFound {
             size = nsLine.substring(with: sizeMatch.range(at: 1))

@@ -61,7 +61,10 @@ struct DownloadTabView: View {
             commandPreviewSection
         }
         .frame(minWidth: 580, minHeight: 560)
-        .onAppear { manager.checkBinaries() }
+        .onAppear {
+            // Defer so published changes don't land inside SwiftUI's launch-time update.
+            DispatchQueue.main.async { manager.checkBinaries() }
+        }
         .onChange(of: manager.state, perform: handleStateChange)
         .sheet(isPresented: $showingFolderPicker) {
             FolderPickerView(selectedURL: $manager.outputFolderURL)

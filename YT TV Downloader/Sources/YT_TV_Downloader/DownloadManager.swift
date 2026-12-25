@@ -97,11 +97,10 @@ final class DownloadManager: ObservableObject {
         if let savedPath, FileManager.default.fileExists(atPath: savedPath) {
             outputFolderURL = URL(fileURLWithPath: savedPath)
         } else {
-            outputFolderURL = FileManager.default.urls(for: .downloadsDirectory, in: .userDomainMask).first!
+            outputFolderURL = FileManager.default.urls(for: .moviesDirectory, in: .userDomainMask).first!
         }
         tvCompatibilityMode = UserDefaults.standard.object(forKey: "tvCompatibilityMode") as? Bool ?? true
         fastParallel = UserDefaults.standard.object(forKey: "fastParallel") as? Bool ?? true
-        checkBinaries()
     }
 
     func checkBinaries() {
@@ -261,7 +260,7 @@ final class DownloadManager: ObservableObject {
         outputURL: URL
     ) -> [String] {
         activeOutputTemplate = outputURL.deletingPathExtension().path + ".%(ext)s"
-        var args: [String] = ["-o", activeOutputTemplate, "--no-playlist", "--no-warnings", "--merge-output-format", "mp4"]
+        var args: [String] = ["-o", activeOutputTemplate, "--no-playlist", "--no-warnings", "--newline", "--progress", "--merge-output-format", "mp4"]
 
         if fastParallel {
             args += ["--concurrent-fragments", "8"]
@@ -350,48 +349,42 @@ final class DownloadManager: ObservableObject {
             process.standardOutput = stdoutPipe
             process.standardError = stderrPipe
 
-            stderrPipe.fileHandleForReading.readabilityHandler = { [weak self] handle in
-                let data = handle.availableData
-                guard !data.isEmpty, let self else { return }
-                for line in bufferState.appendStderr(data) {
-                    if let progress = YTDLPParser.parseProgress(line) {
-                        Task { @MainActor in
-                            self.state = .downloading(
-                                phase: .downloading,
-                                progress: max(0, min(1, progress.percent / 100)),
-                                speed: progress.speed,
-                                eta: progress.eta,
-                                size: progress.size
-                            )
-                        }
-                    } else if line.localizedCaseInsensitiveContains("Merging formats") || line.localizedCaseInsensitiveContains("fixupm3u8") {
-                        Task { @MainActor in
-                            self.state = .downloading(phase: .merging, progress: 1.0, speed: "", eta: "", size: "")
-                        }
+            let stdoutState = ThreadSafeBufferState()
+            let handleLine: @Sendable (String) -> Void = { [weak self] line in
+                guard let self else { return }
+                if let progress = YTDLPParser.parseProgress(line) {
+                    Task { @MainActor in
+                        self.state = .downloading(
+                            phase: .downloading,
+                            progress: max(0, min(1, progress.percent / 100)),
+                            speed: progress.speed,
+                            eta: progress.eta,
+                            size: progress.size
+                        )
+                    }
+                } else if line.localizedCaseInsensitiveContains("Merging formats") || line.localizedCaseInsensitiveContains("fixupm3u8") {
+                    Task { @MainActor in
+                        self.state = .downloading(phase: .merging, progress: 1.0, speed: "", eta: "", size: "")
                     }
                 }
+            }
+
+            // yt-dlp prints progress on stdout; stderr carries warnings and errors.
+            stdoutPipe.fileHandleForReading.readabilityHandler = { handle in
+                let data = handle.availableData
+                guard !data.isEmpty else { return }
+                stdoutState.appendStderr(data).forEach(handleLine)
+            }
+            stderrPipe.fileHandleForReading.readabilityHandler = { handle in
+                let data = handle.availableData
+                guard !data.isEmpty else { return }
+                bufferState.appendStderr(data).forEach(handleLine)
             }
 
             process.terminationHandler = { process in
                 stderrPipe.fileHandleForReading.readabilityHandler = nil
                 stdoutPipe.fileHandleForReading.readabilityHandler = nil
-                for line in bufferState.flushPendingLines() {
-                    if let progress = YTDLPParser.parseProgress(line) {
-                        Task { @MainActor in
-                            self.state = .downloading(
-                                phase: .downloading,
-                                progress: max(0, min(1, progress.percent / 100)),
-                                speed: progress.speed,
-                                eta: progress.eta,
-                                size: progress.size
-                            )
-                        }
-                    } else if line.localizedCaseInsensitiveContains("Merging formats") || line.localizedCaseInsensitiveContains("fixupm3u8") {
-                        Task { @MainActor in
-                            self.state = .downloading(phase: .merging, progress: 1.0, speed: "", eta: "", size: "")
-                        }
-                    }
-                }
+                (stdoutState.flushPendingLines() + bufferState.flushPendingLines()).forEach(handleLine)
                 let errorOutput = bufferState.errorOutput()
                 guard resumeFlag.setIfUnset() else { return }
                 if process.terminationStatus == 0 {
