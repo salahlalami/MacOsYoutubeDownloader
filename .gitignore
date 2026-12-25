@@ -1,0 +1,36 @@
+# Xcode
+*.xcodeproj/*
+*.xcworkspace/*
+*.xcuserstate
+xcshareddata/xcschemes/*.xcscheme
+
+# Build artifacts
+build/
+DerivedData/
+*.dSYM
+*.ipa
+*.app
+
+# Swift
+.build/
+.swiftpm/
+Packages/
+Package.resolved
+
+# macOS
+*.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# CocoaPods
+Pods/
+
+# Generated Xcode project (created by gen_project.py)
+# Uncomment the next line if you prefer NOT to track the generated project:
+# YT TV Downloader/YT TV Downloader.xcodeproj/
+# YT TV Downloader/YT TV Downloader.xcworkspace/

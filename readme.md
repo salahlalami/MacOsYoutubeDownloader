@@ -1,4 +1,4 @@
-# Youtube Downloader
+# YT TV Downloader
 
 macOS desktop app that downloads YouTube videos and converts them to TV-compatible MP4 (H.264 + AAC) files — ready to play on Apple TV, smart TVs, and media players.
 
@@ -6,6 +6,8 @@ macOS desktop app that downloads YouTube videos and converts them to TV-compatib
 [![SwiftUI](https://img.shields.io/badge/framework-SwiftUI-blue.svg)](https://developer.apple.com/swiftui/)
 [![yt-dlp](https://img.shields.io/badge/engine-yt--dlp-green.svg)](https://github.com/yt-dlp/yt-dlp)
 [![ffmpeg](https://img.shields.io/badge/converter-ffmpeg-orange.svg)](https://ffmpeg.org/)
+[![License: AGPL v3](https://img.shields.io/badge/License-AGPL%20v3-blue.svg)](LICENSE)
+[![Contributor Covenant](https://img.shields.io/badge/Contributor%20Covenant-v2.1-ff69b4.svg)](CODE_OF_CONDUCT.md)
 
 ## What it does
 
@@ -97,7 +99,8 @@ Root:
 gen_project.py    # Generates the Xcode project (.pbxproj, workspace, scheme)
 readme.md         # This file
 CLAUDE.md         # Guidance for AI coding agents working on this repo
-docs/             # Advanced documentation (architecture, usage, CLI, etc.)
+LICENSE           # GNU Affero General Public License v3.0 (full text)
+docs/             # Advanced documentation (start with docs/index.md)
 ```
 
 ## How it works
@@ -135,6 +138,14 @@ This project is licensed under the **GNU Affero General Public License v3.0** (A
 ---
 
 **Legal notice:** Downloading YouTube content may be subject to YouTube's Terms of Service and applicable copyright law — use responsibly. The AGPL-3.0 governs the software itself, not the content you download.
+
+## Contributing
+
+We welcome contributions! See [`CONTRIBUTING.md`](CONTRIBUTING.md) for how to get started, the coding conventions, and the pull request checklist. Please also read our [Code of Conduct](CODE_OF_CONDUCT.md).
+
+## Security
+
+See [`SECURITY.md`](SECURITY.md) for how to report security vulnerabilities.
 
 ---
 

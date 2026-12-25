@@ -439,6 +439,7 @@ There is no XCTest target. Manual verification checklist:
 
 - `readme.md` — user-facing overview, quick start, build steps.
 - `LICENSE` — GNU Affero General Public License v3.0 (full text).
+- `docs/index.md` — navigation overview for all `/docs` articles.
 - `docs/architecture.md` — system architecture and data flow.
 - `docs/installation.md` — detailed setup.
 - `docs/usage.md` — user guide.
