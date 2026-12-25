@@ -1,0 +1,7 @@
+/Users/macbook/repo/youtubeDowloader/YT TV Downloader/build/Debug/YT_TV_Downloader.app
+/Users/macbook/repo/youtubeDowloader/YT TV Downloader/build/Debug/YT_TV_Downloader.app
+/Users/macbook/repo/youtubeDowloader/YT TV Downloader/build/Debug/YT_TV_Downloader.app
+/Users/macbook/repo/youtubeDowloader/YT TV Downloader/build/Debug/YT_TV_Downloader.app
+/Users/macbook/repo/youtubeDowloader/YT TV Downloader/build/Debug/YT_TV_Downloader.app
+/Users/macbook/repo/youtubeDowloader/YT TV Downloader/build/Release/YT_TV_Downloader.app
+/Users/macbook/repo/youtubeDowloader/YT TV Downloader/build/Debug/YT_TV_Downloader.app

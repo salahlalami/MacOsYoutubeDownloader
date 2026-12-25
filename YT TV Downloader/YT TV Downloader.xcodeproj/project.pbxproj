@@ -1,0 +1,242 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		10AA00000000000000000001 /* App.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10BB00000000000000000001 /* App.swift */; };
+		10AA00000000000000000002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10BB00000000000000000002 /* ContentView.swift */; };
+		10AA00000000000000000003 /* DownloadManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10BB00000000000000000003 /* DownloadManager.swift */; };
+		10AA00000000000000000004 /* YTDLPParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10BB00000000000000000004 /* YTDLPParser.swift */; };
+		10AA00000000000000000005 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10BB00000000000000000005 /* Models.swift */; };
+		10AA00000000000000000006 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 10BB00000000000000000008 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		10BB00000000000000000001 /* App.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/YT_TV_Downloader/App.swift"; sourceTree = SOURCE_ROOT; };
+		10BB00000000000000000002 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/YT_TV_Downloader/Views/ContentView.swift"; sourceTree = SOURCE_ROOT; };
+		10BB00000000000000000003 /* DownloadManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/YT_TV_Downloader/DownloadManager.swift"; sourceTree = SOURCE_ROOT; };
+		10BB00000000000000000004 /* YTDLPParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/YT_TV_Downloader/YTDLPParser.swift"; sourceTree = SOURCE_ROOT; };
+		10BB00000000000000000005 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/YT_TV_Downloader/Models.swift"; sourceTree = SOURCE_ROOT; };
+		10BB00000000000000000006 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Info.plist"; sourceTree = SOURCE_ROOT; };
+		10BB00000000000000000007 /* YT_TV_Downloader.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = YT_TV_Downloader.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		10BB00000000000000000008 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Assets.xcassets"; sourceTree = SOURCE_ROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		10CC00000000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		10DD00000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				10DD00000000000000000002 /* YT TV Downloader */,
+				10DD00000000000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		10DD00000000000000000002 /* YT TV Downloader */ = {
+			isa = PBXGroup;
+			children = (
+				10BB00000000000000000006 /* Info.plist */,
+				10BB00000000000000000008 /* Assets.xcassets */,
+				10DD00000000000000000004 /* Sources */,
+			);
+			path = "YT TV Downloader";
+			sourceTree = "<group>";
+		};
+		10DD00000000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				10BB00000000000000000007 /* YT_TV_Downloader.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		10DD00000000000000000004 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				10DD00000000000000000005 /* YT_TV_Downloader */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		10DD00000000000000000005 /* YT_TV_Downloader */ = {
+			isa = PBXGroup;
+			children = (
+				10BB00000000000000000001 /* App.swift */,
+				10BB00000000000000000003 /* DownloadManager.swift */,
+				10BB00000000000000000005 /* Models.swift */,
+				10BB00000000000000000004 /* YTDLPParser.swift */,
+				10DD00000000000000000006 /* Views */,
+			);
+			path = YT_TV_Downloader;
+			sourceTree = "<group>";
+		};
+		10DD00000000000000000006 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				10BB00000000000000000002 /* ContentView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		10EE00000000000000000001 /* YT_TV_Downloader */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 10FF00000000000000000001 /* Build configuration list for PBXNativeTarget "YT_TV_Downloader" */;
+			buildPhases = (
+				10AA10000000000000000001 /* Sources */,
+				10CC00000000000000000001 /* Frameworks */,
+				10AA10000000000000000002 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = YT_TV_Downloader;
+			productName = YT_TV_Downloader;
+			productReference = 10BB00000000000000000007 /* YT_TV_Downloader.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		10AA20000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				LastSwiftUpdateCheck = 1600;
+				TargetAttributes = {
+					10EE00000000000000000001 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = 10FF00000000000000000002 /* Build configuration list for PBXProject "YT TV Downloader" */;
+			compatibilityVersion = "Xcode 16.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 10DD00000000000000000001;
+			productRefGroup = 10DD00000000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				10EE00000000000000000001 /* YT_TV_Downloader */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		10AA10000000000000000002 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				10AA00000000000000000006 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		10AA10000000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				10AA00000000000000000001 /* App.swift in Sources */,
+				10AA00000000000000000002 /* ContentView.swift in Sources */,
+				10AA00000000000000000003 /* DownloadManager.swift in Sources */,
+				10AA00000000000000000004 /* YTDLPParser.swift in Sources */,
+				10AA00000000000000000005 /* Models.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		10AA30000000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = Info.plist;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.yttvdownloader.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		10AA30000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = Info.plist;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.yttvdownloader.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		10AA30000000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		10AA30000000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		10FF00000000000000000001 /* Build configuration list for PBXNativeTarget "YT_TV_Downloader" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				10AA30000000000000000001 /* Debug */,
+				10AA30000000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		10FF00000000000000000002 /* Build configuration list for PBXProject "YT TV Downloader" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				10AA30000000000000000003 /* Debug */,
+				10AA30000000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 10AA20000000000000000001 /* Project object */;
+}

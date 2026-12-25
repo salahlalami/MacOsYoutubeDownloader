@@ -1,0 +1,69 @@
+{
+  "" : {
+    "diagnostics" : "/Users/macbook/repo/youtubeDowloader/YT TV Downloader/build/YT TV Downloader.build/Release/YT_TV_Downloader.build/Objects-normal/arm64/YT_TV_Downloader-primary.dia",
+    "emit-module-dependencies" : "/Users/macbook/repo/youtubeDowloader/YT TV Downloader/build/YT TV Downloader.build/Release/YT_TV_Downloader.build/Objects-normal/arm64/YT_TV_Downloader-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/macbook/repo/youtubeDowloader/YT TV Downloader/build/YT TV Downloader.build/Release/YT_TV_Downloader.build/Objects-normal/arm64/YT_TV_Downloader-primary-emit-module.dia",
+    "pch" : "/Users/macbook/repo/youtubeDowloader/YT TV Downloader/build/YT TV Downloader.build/Release/YT_TV_Downloader.build/Objects-normal/arm64/YT_TV_Downloader-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/macbook/repo/youtubeDowloader/YT TV Downloader/build/YT TV Downloader.build/Release/YT_TV_Downloader.build/Objects-normal/arm64/YT_TV_Downloader-primary.swiftdeps"
+  },
+  "/Users/macbook/repo/youtubeDowloader/YT TV Downloader/Sources/YT_TV_Downloader/App.swift" : {
+    "const-values" : "/Users/macbook/repo/youtubeDowloader/YT TV Downloader/build/YT TV Downloader.build/Release/YT_TV_Downloader.build/Objects-normal/arm64/App.swiftconstvalues",
+    "dependencies" : "/Users/macbook/repo/youtubeDowloader/YT TV Downloader/build/YT TV Downloader.build/Release/YT_TV_Downloader.build/Objects-normal/arm64/App.d",
+    "diagnostics" : "/Users/macbook/repo/youtubeDowloader/YT TV Downloader/build/YT TV Downloader.build/Release/YT_TV_Downloader.build/Objects-normal/arm64/App.dia",
+    "index-unit-output-path" : "/YT TV Downloader.build/Release/YT_TV_Downloader.build/Objects-normal/arm64/App.o",
+    "llvm-bc" : "/Users/macbook/repo/youtubeDowloader/YT TV Downloader/build/YT TV Downloader.build/Release/YT_TV_Downloader.build/Objects-normal/arm64/App.bc",
+    "object" : "/Users/macbook/repo/youtubeDowloader/YT TV Downloader/build/YT TV Downloader.build/Release/YT_TV_Downloader.build/Objects-normal/arm64/App.o",
+    "swift-dependencies" : "/Users/macbook/repo/youtubeDowloader/YT TV Downloader/build/YT TV Downloader.build/Release/YT_TV_Downloader.build/Objects-normal/arm64/App.swiftdeps",
+    "swiftmodule" : "/Users/macbook/repo/youtubeDowloader/YT TV Downloader/build/YT TV Downloader.build/Release/YT_TV_Downloader.build/Objects-normal/arm64/App~partial.swiftmodule"
+  },
+  "/Users/macbook/repo/youtubeDowloader/YT TV Downloader/Sources/YT_TV_Downloader/DownloadManager.swift" : {
+    "const-values" : "/Users/macbook/repo/youtubeDowloader/YT TV Downloader/build/YT TV Downloader.build/Release/YT_TV_Downloader.build/Objects-normal/arm64/DownloadManager.swiftconstvalues",
+    "dependencies" : "/Users/macbook/repo/youtubeDowloader/YT TV Downloader/build/YT TV Downloader.build/Release/YT_TV_Downloader.build/Objects-normal/arm64/DownloadManager.d",
+    "diagnostics" : "/Users/macbook/repo/youtubeDowloader/YT TV Downloader/build/YT TV Downloader.build/Release/YT_TV_Downloader.build/Objects-normal/arm64/DownloadManager.dia",
+    "index-unit-output-path" : "/YT TV Downloader.build/Release/YT_TV_Downloader.build/Objects-normal/arm64/DownloadManager.o",
+    "llvm-bc" : "/Users/macbook/repo/youtubeDowloader/YT TV Downloader/build/YT TV Downloader.build/Release/YT_TV_Downloader.build/Objects-normal/arm64/DownloadManager.bc",
+    "object" : "/Users/macbook/repo/youtubeDowloader/YT TV Downloader/build/YT TV Downloader.build/Release/YT_TV_Downloader.build/Objects-normal/arm64/DownloadManager.o",
+    "swift-dependencies" : "/Users/macbook/repo/youtubeDowloader/YT TV Downloader/build/YT TV Downloader.build/Release/YT_TV_Downloader.build/Objects-normal/arm64/DownloadManager.swiftdeps",
+    "swiftmodule" : "/Users/macbook/repo/youtubeDowloader/YT TV Downloader/build/YT TV Downloader.build/Release/YT_TV_Downloader.build/Objects-normal/arm64/DownloadManager~partial.swiftmodule"
+  },
+  "/Users/macbook/repo/youtubeDowloader/YT TV Downloader/Sources/YT_TV_Downloader/Models.swift" : {
+    "const-values" : "/Users/macbook/repo/youtubeDowloader/YT TV Downloader/build/YT TV Downloader.build/Release/YT_TV_Downloader.build/Objects-normal/arm64/Models.swiftconstvalues",
+    "dependencies" : "/Users/macbook/repo/youtubeDowloader/YT TV Downloader/build/YT TV Downloader.build/Release/YT_TV_Downloader.build/Objects-normal/arm64/Models.d",
+    "diagnostics" : "/Users/macbook/repo/youtubeDowloader/YT TV Downloader/build/YT TV Downloader.build/Release/YT_TV_Downloader.build/Objects-normal/arm64/Models.dia",
+    "index-unit-output-path" : "/YT TV Downloader.build/Release/YT_TV_Downloader.build/Objects-normal/arm64/Models.o",
+    "llvm-bc" : "/Users/macbook/repo/youtubeDowloader/YT TV Downloader/build/YT TV Downloader.build/Release/YT_TV_Downloader.build/Objects-normal/arm64/Models.bc",
+    "object" : "/Users/macbook/repo/youtubeDowloader/YT TV Downloader/build/YT TV Downloader.build/Release/YT_TV_Downloader.build/Objects-normal/arm64/Models.o",
+    "swift-dependencies" : "/Users/macbook/repo/youtubeDowloader/YT TV Downloader/build/YT TV Downloader.build/Release/YT_TV_Downloader.build/Objects-normal/arm64/Models.swiftdeps",
+    "swiftmodule" : "/Users/macbook/repo/youtubeDowloader/YT TV Downloader/build/YT TV Downloader.build/Release/YT_TV_Downloader.build/Objects-normal/arm64/Models~partial.swiftmodule"
+  },
+  "/Users/macbook/repo/youtubeDowloader/YT TV Downloader/Sources/YT_TV_Downloader/Views/ContentView.swift" : {
+    "const-values" : "/Users/macbook/repo/youtubeDowloader/YT TV Downloader/build/YT TV Downloader.build/Release/YT_TV_Downloader.build/Objects-normal/arm64/ContentView.swiftconstvalues",
+    "dependencies" : "/Users/macbook/repo/youtubeDowloader/YT TV Downloader/build/YT TV Downloader.build/Release/YT_TV_Downloader.build/Objects-normal/arm64/ContentView.d",
+    "diagnostics" : "/Users/macbook/repo/youtubeDowloader/YT TV Downloader/build/YT TV Downloader.build/Release/YT_TV_Downloader.build/Objects-normal/arm64/ContentView.dia",
+    "index-unit-output-path" : "/YT TV Downloader.build/Release/YT_TV_Downloader.build/Objects-normal/arm64/ContentView.o",
+    "llvm-bc" : "/Users/macbook/repo/youtubeDowloader/YT TV Downloader/build/YT TV Downloader.build/Release/YT_TV_Downloader.build/Objects-normal/arm64/ContentView.bc",
+    "object" : "/Users/macbook/repo/youtubeDowloader/YT TV Downloader/build/YT TV Downloader.build/Release/YT_TV_Downloader.build/Objects-normal/arm64/ContentView.o",
+    "swift-dependencies" : "/Users/macbook/repo/youtubeDowloader/YT TV Downloader/build/YT TV Downloader.build/Release/YT_TV_Downloader.build/Objects-normal/arm64/ContentView.swiftdeps",
+    "swiftmodule" : "/Users/macbook/repo/youtubeDowloader/YT TV Downloader/build/YT TV Downloader.build/Release/YT_TV_Downloader.build/Objects-normal/arm64/ContentView~partial.swiftmodule"
+  },
+  "/Users/macbook/repo/youtubeDowloader/YT TV Downloader/Sources/YT_TV_Downloader/YTDLPParser.swift" : {
+    "const-values" : "/Users/macbook/repo/youtubeDowloader/YT TV Downloader/build/YT TV Downloader.build/Release/YT_TV_Downloader.build/Objects-normal/arm64/YTDLPParser.swiftconstvalues",
+    "dependencies" : "/Users/macbook/repo/youtubeDowloader/YT TV Downloader/build/YT TV Downloader.build/Release/YT_TV_Downloader.build/Objects-normal/arm64/YTDLPParser.d",
+    "diagnostics" : "/Users/macbook/repo/youtubeDowloader/YT TV Downloader/build/YT TV Downloader.build/Release/YT_TV_Downloader.build/Objects-normal/arm64/YTDLPParser.dia",
+    "index-unit-output-path" : "/YT TV Downloader.build/Release/YT_TV_Downloader.build/Objects-normal/arm64/YTDLPParser.o",
+    "llvm-bc" : "/Users/macbook/repo/youtubeDowloader/YT TV Downloader/build/YT TV Downloader.build/Release/YT_TV_Downloader.build/Objects-normal/arm64/YTDLPParser.bc",
+    "object" : "/Users/macbook/repo/youtubeDowloader/YT TV Downloader/build/YT TV Downloader.build/Release/YT_TV_Downloader.build/Objects-normal/arm64/YTDLPParser.o",
+    "swift-dependencies" : "/Users/macbook/repo/youtubeDowloader/YT TV Downloader/build/YT TV Downloader.build/Release/YT_TV_Downloader.build/Objects-normal/arm64/YTDLPParser.swiftdeps",
+    "swiftmodule" : "/Users/macbook/repo/youtubeDowloader/YT TV Downloader/build/YT TV Downloader.build/Release/YT_TV_Downloader.build/Objects-normal/arm64/YTDLPParser~partial.swiftmodule"
+  },
+  "/Users/macbook/repo/youtubeDowloader/YT TV Downloader/build/YT TV Downloader.build/Release/YT_TV_Downloader.build/DerivedSources/GeneratedAssetSymbols.swift" : {
+    "const-values" : "/Users/macbook/repo/youtubeDowloader/YT TV Downloader/build/YT TV Downloader.build/Release/YT_TV_Downloader.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftconstvalues",
+    "dependencies" : "/Users/macbook/repo/youtubeDowloader/YT TV Downloader/build/YT TV Downloader.build/Release/YT_TV_Downloader.build/Objects-normal/arm64/GeneratedAssetSymbols.d",
+    "diagnostics" : "/Users/macbook/repo/youtubeDowloader/YT TV Downloader/build/YT TV Downloader.build/Release/YT_TV_Downloader.build/Objects-normal/arm64/GeneratedAssetSymbols.dia",
+    "index-unit-output-path" : "/YT TV Downloader.build/Release/YT_TV_Downloader.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "llvm-bc" : "/Users/macbook/repo/youtubeDowloader/YT TV Downloader/build/YT TV Downloader.build/Release/YT_TV_Downloader.build/Objects-normal/arm64/GeneratedAssetSymbols.bc",
+    "object" : "/Users/macbook/repo/youtubeDowloader/YT TV Downloader/build/YT TV Downloader.build/Release/YT_TV_Downloader.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "swift-dependencies" : "/Users/macbook/repo/youtubeDowloader/YT TV Downloader/build/YT TV Downloader.build/Release/YT_TV_Downloader.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftdeps",
+    "swiftmodule" : "/Users/macbook/repo/youtubeDowloader/YT TV Downloader/build/YT TV Downloader.build/Release/YT_TV_Downloader.build/Objects-normal/arm64/GeneratedAssetSymbols~partial.swiftmodule"
+  }
+}

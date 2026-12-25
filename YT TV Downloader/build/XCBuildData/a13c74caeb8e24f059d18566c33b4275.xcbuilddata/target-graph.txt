@@ -1,0 +1,2 @@
+Target dependency graph (1 target)
+Target 'YT_TV_Downloader' in project 'YT TV Downloader' (no dependencies)
