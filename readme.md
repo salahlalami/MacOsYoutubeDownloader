@@ -1,4 +1,4 @@
-# YT TV Downloader
+# Youtube Downloader
 
 macOS desktop app that downloads YouTube videos and converts them to TV-compatible MP4 (H.264 + AAC) files — ready to play on Apple TV, smart TVs, and media players.
 
